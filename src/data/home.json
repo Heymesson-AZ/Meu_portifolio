@@ -1,0 +1,22 @@
+{
+  "nome": "Seu Nome",
+  "cargos": [
+    "Desenvolvedor Front-End",
+    "Desenvolvedor React",
+    "Criador de Interfaces Web"
+  ],
+  "redesSociais": [
+    {
+      "rede": "linkedin",
+      "url": "https://linkedin.com/in/seu-usuario"
+    },
+    {
+      "rede": "github",
+      "url": "https://github.com/seu-usuario"
+    },
+    {
+      "rede": "email",
+      "url": "mailto:seu-email@exemplo.com"
+    }
+  ]
+}

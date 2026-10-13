@@ -1,0 +1,35 @@
+{
+  "introducao": "Principais tecnologias, linguagens e ferramentas que utilizo no dia a dia.",
+  "categorias": [
+    {
+      "titulo": "Linguagens e Front-End",
+      "itens": [
+        {
+          "nome": "JavaScript",
+          "icone": ""
+        },
+        {
+          "nome": "React",
+          "icone": ""
+        },
+        {
+          "nome": "HTML5 & CSS3",
+          "icone": ""
+        }
+      ]
+    },
+    {
+      "titulo": "Ferramentas e Outros",
+      "itens": [
+        {
+          "nome": "Git & GitHub",
+          "icone": ""
+        },
+        {
+          "nome": "Vite",
+          "icone": ""
+        }
+      ]
+    }
+  ]
+}

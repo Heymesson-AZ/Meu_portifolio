@@ -1,0 +1,21 @@
+{
+  "projetos": [
+    {
+      "id": 1,
+      "titulo": "Meu Portfólio Pessoal",
+      "descricao": "Portfólio interativo orientado a dados (JSON) construído com React e Vite, com suporte a modo claro/escuro.",
+      "imagem": "",
+      "tags": ["React", "Vite", "JavaScript", "CSS Modules"],
+      "links": [
+        {
+          "texto": "GitHub",
+          "url": "https://github.com/seu-usuario/Meu_portifolio"
+        },
+        {
+          "texto": "Ver Online",
+          "url": "https://seu-portfolio.vercel.app"
+        }
+      ]
+    }
+  ]
+}

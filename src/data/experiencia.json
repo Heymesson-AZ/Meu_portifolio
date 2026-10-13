@@ -1,0 +1,15 @@
+{
+  "experiencias": [
+    {
+      "id": 1,
+      "cargo": "Desenvolvedor Front-End",
+      "empresa": "Nome da Empresa ou Projeto Freelance",
+      "periodo": "Jan 2025 - Atual",
+      "tipoTrabalho": "Remoto",
+      "atividades": [
+        "Desenvolvimento de interfaces modernas e responsivas com React.",
+        "Integração com APIs REST e otimização de performance."
+      ]
+    }
+  ]
+}

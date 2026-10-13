@@ -1,0 +1,28 @@
+{
+  "secoes": [
+    {
+      "titulo": "Início",
+      "rota": "/"
+    },
+    {
+      "titulo": "Sobre Mim",
+      "rota": "/sobre"
+    },
+    {
+      "titulo": "Habilidades",
+      "rota": "/habilidades"
+    },
+    {
+      "titulo": "Educação",
+      "rota": "/educacao"
+    },
+    {
+      "titulo": "Experiência",
+      "rota": "/experiencia"
+    },
+    {
+      "titulo": "Projetos",
+      "rota": "/projetos"
+    }
+  ]
+}
