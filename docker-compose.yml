@@ -1,0 +1,28 @@
+services:
+  # Ambiente de Desenvolvimento (com Hot-Reload ao editar arquivos)
+  dev:
+    build:
+      context: .
+      target: dev
+    container_name: portfolio-dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+    restart: unless-stopped
+
+  # Ambiente de Produção (versão final otimizada com Nginx)
+  prod:
+    build:
+      context: .
+      target: prod
+    container_name: portfolio-prod
+    ports:
+      - "8080:80"
+    profiles:
+      - prod
+    restart: unless-stopped
+

@@ -135,3 +135,36 @@ Usar prefixos deixa seu histórico no GitHub muito mais organizado e profissiona
 | **`docs:`** | Alterações em arquivos `.md` | `git commit -m "docs: atualiza guia de estrutura"` |
 | **`chore:`** | Atualização de pacotes/configuração | `git commit -m "chore: atualiza dependências do projeto"` |
 
+
+## **git checkout main && git pull origin main && git merge dev && git push origin main && git checkout dev**
+
+Essa linha junta 5 comandos do Git em um só usando o &&.
+
+No terminal, o símbolo `&&`significa: "Execute o próximo comando somente se o comando anterior deu certo". Se der algum erro no meio do caminho, ele para na hora por segurança.
+
+Pense nas suas branches como duas salas:
+
+dev (Oficina): Onde você mexe, testa e constrói coisas novas.
+main (Vitrine / Loja Oficial): Onde fica a versão final do seu portfólio que todo mundo vê.
+
+Veja o que cada pedaço daquela linha faz, passo a passo:
+
+## 1. `git checkout main`
+Tradução: "Saia da oficina (dev) e entre na vitrine (main)."
+Por que fazer: Para atualizar a branch main, primeiro você precisa estar dentro dela.
+
+## 2. `&& git pull origin main`
+Tradução: "Se mudou para a main com sucesso, baixe qualquer novidade que esteja lá no GitHub."
+Por que fazer: É uma trava de segurança. Garante que a sua main aqui do Codespace está 100% igual à main do site do GitHub antes de você colocar coisas novas nela.
+
+## 3. `&& git merge dev`
+Tradução: "Agora traga tudo o que eu fiz na dev para dentro da main."
+Por que fazer: A palavra merge significa juntar/mesclar. Ele pega todas as alterações que você já salvou na dev e copia para a main.
+
+## 4.` && git push origin main`
+Tradução: "Envie a main atualizada para o GitHub!"
+Por que fazer: Até o passo 3, a atualização só existia dentro do seu Codespace. O push publica de verdade lá no GitHub (e atualiza seu site, caso esteja conectado à main).
+
+## 5. `&& git checkout dev`
+Tradução: "Pronto! Agora volte imediatamente para a oficina (dev)."
+Por que fazer: É muito comum a pessoa atualizar a main, esquecer que está nela, e no dia seguinte começar a programar direto na main sem querer. Esse último comando já te devolve para a dev automaticamente para você nunca correr esse risco!
