@@ -5,7 +5,7 @@ Portfólio profissional de Heymesson Azevêdo, estudante de Análise e Desenvolv
 - [Sistema Web de Gestão de Livros](https://github.com/Heymesson-AZ/Sistema-Web-de-Livros) — Sistema web com Laravel, Blade e JavaScript, hospedado na Oracle Cloud.
 - [App Lista de Compras](https://github.com/Heymesson-AZ/App-Lista-de-Compra) — Aplicativo mobile com React Native, Expo e AsyncStorage.
 - [Quiz de Múltipla Escolha](https://github.com/Heymesson-AZ/Quiz_Multipla_Escolha) — Quiz sobre fundamentos de Python, feito com Python e Streamlit.
-- [Landing Page JM Piscinas](https://github.com/Heymesson-AZ/Landing-Page-Interativa-JR-Piscinas) — Landing page interativa com React, Vite, Tailwind CSS e Docker.
+- [Landing Page JM Piscinas](https://github.com/Heymesson-AZ/Landing-Page-Interativa-JM-Piscinas) — Landing page interativa com React, Vite, Tailwind CSS e Docker.
 - [Labirinto do Tesouro](https://github.com/Heymesson-AZ/Labirinto-do-Tesouro) — Jogo interativo em JavaScript.
 ## 🛠️ Tecnologias
 React • Vite • JavaScript • Bootstrap • Docker • PHP • Laravel • MySQL • React Native • Python
