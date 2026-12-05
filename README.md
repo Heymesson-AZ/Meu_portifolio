@@ -1,16 +1,21 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+# 💼 Portfólio — Heymesson Azevêdo
+Portfólio profissional de Heymesson Azevêdo, estudante de Análise e Desenvolvimento de Sistemas (2º semestre) no Senac Taguatinga, em busca de estágio em TI (Suporte e Desenvolvimento) em Brasília/DF.
+## 🚀 Projetos em destaque
+- [Sistema SGHA](https://github.com/Heymesson-AZ/Sistema-SGHA) — Sistema web de gerenciamento comercial (PHP, MySQL, JavaScript, Bootstrap, MVC), com dashboard, RBAC, API REST com JWT, relatórios em PDF e auditoria. Projeto Integrador do curso técnico em ADS.
+- [Sistema Web de Gestão de Livros](https://github.com/Heymesson-AZ/Sistema-Web-de-Livros) — Sistema web com Laravel, Blade e JavaScript, hospedado na Oracle Cloud.
+- [App Lista de Compras](https://github.com/Heymesson-AZ/App-Lista-de-Compra) — Aplicativo mobile com React Native, Expo e AsyncStorage.
+- [Quiz de Múltipla Escolha](https://github.com/Heymesson-AZ/Quiz_Multipla_Escolha) — Quiz sobre fundamentos de Python, feito com Python e Streamlit.
+- [Landing Page JM Piscinas](https://github.com/Heymesson-AZ/Landing-Page-Interativa-JR-Piscinas) — Landing page interativa com React, Vite, Tailwind CSS e Docker.
+- [Labirinto do Tesouro](https://github.com/Heymesson-AZ/Labirinto-do-Tesouro) — Jogo interativo em JavaScript.
+## 🛠️ Tecnologias
+React • Vite • JavaScript • Bootstrap • Docker • PHP • Laravel • MySQL • React Native • Python
+## ⚙️ Como executar
+```
+npm install
+npm run dev
+```
+Ou com Docker: `docker compose up --build`
+## 📫 Contato
+- LinkedIn: https://www.linkedin.com/in/heymesson-dev
+- GitHub: https://github.com/Heymesson-AZ
+- E-mail: heymessonsilva@gmail.com
